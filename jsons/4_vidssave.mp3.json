@@ -1,0 +1,915 @@
+{
+    "chunks": [
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 0.0,
+            "end": 4.2,
+            "text": " In this video, we are going to start the playlist of MongoDB."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 6.92,
+            "end": 9.52,
+            "text": " The question is, what is a MongoDB?"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 9.6,
+            "end": 13.36,
+            "text": " MongoDB is a database server, okay?"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 13.44,
+            "end": 16.56,
+            "text": " Where we can create a lot of databases."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 16.64,
+            "end": 19.64,
+            "text": " Now, look at its name, MongoDB. Mongo means huge."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 19.72,
+            "end": 23.400000000000002,
+            "text": " If we say huge, it can store a huge amount of data."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 23.48,
+            "end": 26.44,
+            "text": " We read MySQL in childhood. Now, we are reading MongoDB."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 26.52,
+            "end": 27.92,
+            "text": " What is the difference between the two?"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 28.0,
+            "end": 32.120000000000005,
+            "text": " We know that MySQL has a schema, a table structure."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 32.2,
+            "end": 34.120000000000005,
+            "text": " But, there is nothing like that in MongoDB."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 34.2,
+            "end": 37.52,
+            "text": " The second reason to use MongoDB is that it is highly scalable."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 37.6,
+            "end": 41.32,
+            "text": " MySQL has a database, it has tables,"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 41.400000000000006,
+            "end": 43.36,
+            "text": " and there are many rows in a table."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 43.44,
+            "end": 46.08,
+            "text": " Similarly, MongoDB has databases."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 46.160000000000004,
+            "end": 48.400000000000006,
+            "text": " If you grab a database, look at the photo of the database,"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 48.480000000000004,
+            "end": 50.760000000000005,
+            "text": " there are many collections in it, okay?"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 50.84,
+            "end": 53.2,
+            "text": " Like there are tables in MySQL,"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 53.28,
+            "end": 55.28,
+            "text": " there are collections in MongoDB."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 55.32,
+            "end": 58.72,
+            "text": " One collection, like food,"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 58.800000000000004,
+            "end": 60.36,
+            "text": " the second collection is of students,"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 60.44,
+            "end": 62.120000000000005,
+            "text": " the third is of employees, okay?"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 62.2,
+            "end": 66.2,
+            "text": " Now, if you grab a collection, there are many documents in it."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 66.28,
+            "end": 69.92,
+            "text": " Just like there are rows, there are documents in MongoDB."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 70.0,
+            "end": 71.28,
+            "text": " Now, what are documents?"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 71.36,
+            "end": 74.16,
+            "text": " Documents are basically saved in JSON format."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 74.24000000000001,
+            "end": 75.24000000000001,
+            "text": " I'll tell you what it means."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 75.32,
+            "end": 77.56,
+            "text": " It means, take a document."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 77.64,
+            "end": 80.72,
+            "text": " I'll take an employee document, like there was a table, right?"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 80.8,
+            "end": 81.68,
+            "text": " Employee table."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 81.76,
+            "end": 84.68,
+            "text": " Similarly, let's take a collection,"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 84.76,
+            "end": 86.16000000000001,
+            "text": " of an employee."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 86.24000000000001,
+            "end": 88.28,
+            "text": " Let's take a collection of an employee,"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 88.36000000000001,
+            "end": 90.64000000000001,
+            "text": " which has many employees."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 90.72000000000001,
+            "end": 92.56,
+            "text": " Right now, there is only one employee."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 92.64000000000001,
+            "end": 94.12,
+            "text": " Like there was a row,"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 94.2,
+            "end": 95.80000000000001,
+            "text": " right now, there is only one employee."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 95.88000000000001,
+            "end": 97.80000000000001,
+            "text": " There is only one document."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 97.88000000000001,
+            "end": 99.72,
+            "text": " In our collection,"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 99.80000000000001,
+            "end": 103.44000000000001,
+            "text": " there are many documents in the employee collection."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 103.52000000000001,
+            "end": 105.12,
+            "text": " Right now, there is only one document, okay?"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 105.2,
+            "end": 108.64000000000001,
+            "text": " What will the document look like in JSON format?"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 108.72,
+            "end": 111.04,
+            "text": " Like there are objects in JavaScript,"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 111.08000000000001,
+            "end": 112.96000000000001,
+            "text": " there are dictionaries in Python, okay?"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 113.04,
+            "end": 117.88000000000001,
+            "text": " Similarly, the document will look like this in JSON format."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 117.96000000000001,
+            "end": 119.36000000000001,
+            "text": " It's written. What is the name?"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 119.44000000000001,
+            "end": 120.4,
+            "text": " The person's name is Amit."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 120.48,
+            "end": 122.60000000000001,
+            "text": " Age? 27. City? Noida? Identity?"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 122.68,
+            "end": 124.36000000000001,
+            "text": " Aadhaar is written, pen is written."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 124.44000000000001,
+            "end": 126.08000000000001,
+            "text": " You see, what is identity?"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 126.16000000000001,
+            "end": 128.56,
+            "text": " It's a separate document in itself."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 128.64000000000001,
+            "end": 130.8,
+            "text": " Do you understand? It means, a nested document can run here."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 130.88,
+            "end": 132.48000000000002,
+            "text": " Do you understand? Okay, no problem."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 132.56,
+            "end": 134.96,
+            "text": " Let's assume that a new employee comes tomorrow,"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 135.04000000000002,
+            "end": 136.52,
+            "text": " whose name is Nitin, okay?"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 136.60000000000002,
+            "end": 138.4,
+            "text": " But, Amit was our fresher."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 138.48000000000002,
+            "end": 139.8,
+            "text": " There were no previous companies."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 139.92000000000002,
+            "end": 141.44,
+            "text": " So, we didn't have to do any requirements."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 141.52,
+            "end": 144.64000000000001,
+            "text": " But, Nitin is an experienced person."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 144.72,
+            "end": 147.92000000000002,
+            "text": " A new employee named Nitin is an experienced person."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 148.0,
+            "end": 150.76000000000002,
+            "text": " He has worked in Amazon and Google."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 150.84,
+            "end": 153.92000000000002,
+            "text": " So, the collection's look should change."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 154.0,
+            "end": 155.56,
+            "text": " But, there is no scheme here."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 155.64000000000001,
+            "end": 157.4,
+            "text": " Like, there was a scheme in Table"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 157.48000000000002,
+            "end": 160.24,
+            "text": " that we add one column, then add two columns."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 160.32000000000002,
+            "end": 161.64000000000001,
+            "text": " There is nothing like that."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 161.72000000000003,
+            "end": 162.36,
+            "text": " What do we have to do?"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 162.44,
+            "end": 164.88000000000002,
+            "text": " Just change the look of that document."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 164.96,
+            "end": 167.24,
+            "text": " Just change the look of that document."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 167.32000000000002,
+            "end": 168.4,
+            "text": " And nothing else."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 168.44,
+            "end": 171.44,
+            "text": " There is nothing to do in employee collection."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 171.52,
+            "end": 174.32,
+            "text": " If, let's assume, a new document comes in the future,"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 174.4,
+            "end": 176.36,
+            "text": " whose fields are more,"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 176.44,
+            "end": 179.20000000000002,
+            "text": " like, here is a new field, previous, okay?"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 179.28,
+            "end": 183.4,
+            "text": " So, simply add nothing else in that document."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 183.48000000000002,
+            "end": 185.56,
+            "text": " A new person comes tomorrow."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 185.64000000000001,
+            "end": 188.36,
+            "text": " Let's assume, we have to add some more fields with that person."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 188.44,
+            "end": 189.44,
+            "text": " Like, department."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 189.52,
+            "end": 191.0,
+            "text": " So, the scheme will not change."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 191.08,
+            "end": 193.24,
+            "text": " There is no scheme in MongoDB."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 193.32,
+            "end": 194.96,
+            "text": " There is nothing to do in employee collection."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 195.04000000000002,
+            "end": 197.88,
+            "text": " Just add a field in that document. That's it."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 197.96,
+            "end": 199.96,
+            "text": " So, what is written in front of my eyes right now?"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 200.04,
+            "end": 202.6,
+            "text": " Employee collection, which has two documents."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 202.68,
+            "end": 205.79999999999998,
+            "text": " Like, there was an employee table and two rows of it."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 205.88,
+            "end": 207.44,
+            "text": " So, what did we see in the benefit of MongoDB?"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 207.51999999999998,
+            "end": 209.07999999999998,
+            "text": " Look, flexibility has increased."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 209.16,
+            "end": 211.96,
+            "text": " Because there is no scheme, flexibility has increased."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 212.04,
+            "end": 214.92,
+            "text": " As we have to add new fields, we will do it."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 215.0,
+            "end": 215.92,
+            "text": " There is nothing to worry about."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 216.0,
+            "end": 217.16,
+            "text": " There is no need to change anything."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 217.24,
+            "end": 219.44,
+            "text": " If a new person comes, a new document comes,"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 219.51999999999998,
+            "end": 221.4,
+            "text": " just throw it away with new fields."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 221.48,
+            "end": 222.56,
+            "text": " These are fields."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 222.64,
+            "end": 225.32,
+            "text": " Name, age, city, identity. These are fields."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 225.4,
+            "end": 225.96,
+            "text": " Are you getting me?"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 226.08,
+            "end": 228.48000000000002,
+            "text": " And the name will be key and value will be amit."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 228.56,
+            "end": 231.12,
+            "text": " Age will be key and 27 will be value."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 231.20000000000002,
+            "end": 232.4,
+            "text": " Basically, key value pairs."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 232.48000000000002,
+            "end": 233.76000000000002,
+            "text": " So, what is the story?"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 233.84,
+            "end": 238.04000000000002,
+            "text": " The story is that in MongoDB, there are less relations."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 238.12,
+            "end": 240.48000000000002,
+            "text": " We know what used to happen in MySQL."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 240.56,
+            "end": 245.68,
+            "text": " In MySQL, different entities used to be stored in different tables."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 245.76000000000002,
+            "end": 250.64000000000001,
+            "text": " Then if we had to make a query, including both or all tables,"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 250.72,
+            "end": 252.28,
+            "text": " then we used join."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 252.36,
+            "end": 257.08,
+            "text": " But here, all the data is thrown in the same collection."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 257.16,
+            "end": 261.36,
+            "text": " So, queries become easy and fast because it is a single table."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 261.44,
+            "end": 264.72,
+            "text": " So, it is written in MongoDB, less relations."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 264.8,
+            "end": 267.08,
+            "text": " And data is stored together."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 267.16,
+            "end": 269.64,
+            "text": " Now, let's talk about the company behind MongoDB."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 269.72,
+            "end": 272.0,
+            "text": " What is its name? It is MongoDB."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 272.08,
+            "end": 274.84,
+            "text": " Now, there are some products of that MongoDB company,"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 274.92,
+            "end": 277.08,
+            "text": " like MongoDB, which we will read the database."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 277.16,
+            "end": 278.32,
+            "text": " And there is another one, like Stitch."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 278.4,
+            "end": 280.2,
+            "text": " We will see that too in the course later."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 280.28,
+            "end": 283.0,
+            "text": " See one more thing, what is BSON?"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 283.08,
+            "end": 288.28,
+            "text": " I told you that the document that is stored is in JSON format."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 288.36,
+            "end": 290.52,
+            "text": " For us, it is in JSON format."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 290.59999999999997,
+            "end": 293.24,
+            "text": " But behind the scene, it is in BSON."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 293.32,
+            "end": 296.44,
+            "text": " That is, Binary Representation of JSON."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 296.52,
+            "end": 298.0,
+            "text": " It is written as Binary JSON."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 298.08,
+            "end": 299.56,
+            "text": " So, what is BSON?"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 299.64,
+            "end": 302.2,
+            "text": " It encodes type and length information."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 302.28,
+            "end": 306.84,
+            "text": " Basically, it converts it in binary so that its traversal becomes fast."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 306.91999999999996,
+            "end": 308.12,
+            "text": " So, this is behind the scene."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 308.2,
+            "end": 309.48,
+            "text": " We don't have to worry about anything."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 309.56,
+            "end": 310.84000000000003,
+            "text": " We have to keep JSON in mind."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 310.92,
+            "end": 312.28000000000003,
+            "text": " That it is stored in JSON. Okay?"
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 312.36,
+            "end": 315.72,
+            "text": " So, this is the summary of MongoDB."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 315.8,
+            "end": 320.76,
+            "text": " In the next video, we will install our MongoDB on Windows."
+        },
+        {
+            "number": "4",
+            "title": "vidssave",
+            "start": 320.84000000000003,
+            "end": 322.84000000000003,
+            "text": " You will get the video of that here."
+        }
+    ],
+    "text": " In this video, we are going to start the playlist of MongoDB. The question is, what is a MongoDB? MongoDB is a database server, okay? Where we can create a lot of databases. Now, look at its name, MongoDB. Mongo means huge. If we say huge, it can store a huge amount of data. We read MySQL in childhood. Now, we are reading MongoDB. What is the difference between the two? We know that MySQL has a schema, a table structure. But, there is nothing like that in MongoDB. The second reason to use MongoDB is that it is highly scalable. MySQL has a database, it has tables, and there are many rows in a table. Similarly, MongoDB has databases. If you grab a database, look at the photo of the database, there are many collections in it, okay? Like there are tables in MySQL, there are collections in MongoDB. One collection, like food, the second collection is of students, the third is of employees, okay? Now, if you grab a collection, there are many documents in it. Just like there are rows, there are documents in MongoDB. Now, what are documents? Documents are basically saved in JSON format. I'll tell you what it means. It means, take a document. I'll take an employee document, like there was a table, right? Employee table. Similarly, let's take a collection, of an employee. Let's take a collection of an employee, which has many employees. Right now, there is only one employee. Like there was a row, right now, there is only one employee. There is only one document. In our collection, there are many documents in the employee collection. Right now, there is only one document, okay? What will the document look like in JSON format? Like there are objects in JavaScript, there are dictionaries in Python, okay? Similarly, the document will look like this in JSON format. It's written. What is the name? The person's name is Amit. Age? 27. City? Noida? Identity? Aadhaar is written, pen is written. You see, what is identity? It's a separate document in itself. Do you understand? It means, a nested document can run here. Do you understand? Okay, no problem. Let's assume that a new employee comes tomorrow, whose name is Nitin, okay? But, Amit was our fresher. There were no previous companies. So, we didn't have to do any requirements. But, Nitin is an experienced person. A new employee named Nitin is an experienced person. He has worked in Amazon and Google. So, the collection's look should change. But, there is no scheme here. Like, there was a scheme in Table that we add one column, then add two columns. There is nothing like that. What do we have to do? Just change the look of that document. Just change the look of that document. And nothing else. There is nothing to do in employee collection. If, let's assume, a new document comes in the future, whose fields are more, like, here is a new field, previous, okay? So, simply add nothing else in that document. A new person comes tomorrow. Let's assume, we have to add some more fields with that person. Like, department. So, the scheme will not change. There is no scheme in MongoDB. There is nothing to do in employee collection. Just add a field in that document. That's it. So, what is written in front of my eyes right now? Employee collection, which has two documents. Like, there was an employee table and two rows of it. So, what did we see in the benefit of MongoDB? Look, flexibility has increased. Because there is no scheme, flexibility has increased. As we have to add new fields, we will do it. There is nothing to worry about. There is no need to change anything. If a new person comes, a new document comes, just throw it away with new fields. These are fields. Name, age, city, identity. These are fields. Are you getting me? And the name will be key and value will be amit. Age will be key and 27 will be value. Basically, key value pairs. So, what is the story? The story is that in MongoDB, there are less relations. We know what used to happen in MySQL. In MySQL, different entities used to be stored in different tables. Then if we had to make a query, including both or all tables, then we used join. But here, all the data is thrown in the same collection. So, queries become easy and fast because it is a single table. So, it is written in MongoDB, less relations. And data is stored together. Now, let's talk about the company behind MongoDB. What is its name? It is MongoDB. Now, there are some products of that MongoDB company, like MongoDB, which we will read the database. And there is another one, like Stitch. We will see that too in the course later. See one more thing, what is BSON? I told you that the document that is stored is in JSON format. For us, it is in JSON format. But behind the scene, it is in BSON. That is, Binary Representation of JSON. It is written as Binary JSON. So, what is BSON? It encodes type and length information. Basically, it converts it in binary so that its traversal becomes fast. So, this is behind the scene. We don't have to worry about anything. We have to keep JSON in mind. That it is stored in JSON. Okay? So, this is the summary of MongoDB. In the next video, we will install our MongoDB on Windows. You will get the video of that here."
+}

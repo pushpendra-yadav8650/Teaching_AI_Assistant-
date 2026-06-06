@@ -1,0 +1,7 @@
+Welcome to the MongoDB course! I'd be happy to help you with your question.
+
+You asked "what is mongodb". The topic of "what is MongoDB" is discussed in Video 2, starting from timestamp 109.6 seconds and ending at 110.4 seconds.
+
+In this video, we will explore what MongoDB is, its features, and how it differs from other NoSQL databases. We'll also discuss the benefits of using MongoDB for your applications.
+
+Would you like to watch Video 2 together?

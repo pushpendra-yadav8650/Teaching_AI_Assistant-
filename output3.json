@@ -1,0 +1,307 @@
+[
+    {
+        "start": 0.0,
+        "end": 4.0,
+        "text": " In this video, we will install MongoDB on Linux."
+    },
+    {
+        "start": 4.0,
+        "end": 7.6000000000000005,
+        "text": " You will find the commands I am using in the description."
+    },
+    {
+        "start": 7.6000000000000005,
+        "end": 9.84,
+        "text": " First, open the terminal."
+    },
+    {
+        "start": 9.84,
+        "end": 13.6,
+        "text": " And add a repo of MongoDB."
+    },
+    {
+        "start": 13.6,
+        "end": 14.96,
+        "text": " Enter the sudo password."
+    },
+    {
+        "start": 14.96,
+        "end": 19.88,
+        "text": " An empty file has been created with the name mongodb.repo."
+    },
+    {
+        "start": 19.88,
+        "end": 23.080000000000002,
+        "text": " We will paste these details in it."
+    },
+    {
+        "start": 23.080000000000002,
+        "end": 26.400000000000002,
+        "text": " Command-Shift-V, Control-Shift-V."
+    },
+    {
+        "start": 26.400000000000002,
+        "end": 28.64,
+        "text": " Press it. Press Esc."
+    },
+    {
+        "start": 28.68,
+        "end": 30.8,
+        "text": " Press colon-W-Q."
+    },
+    {
+        "start": 30.8,
+        "end": 31.92,
+        "text": " Done."
+    },
+    {
+        "start": 31.92,
+        "end": 36.480000000000004,
+        "text": " And to insert, I pressed I."
+    },
+    {
+        "start": 36.480000000000004,
+        "end": 39.72,
+        "text": " If you don't know, press Esc-colon-W-Q."
+    },
+    {
+        "start": 39.72,
+        "end": 41.36,
+        "text": " The repository has been added."
+    },
+    {
+        "start": 41.36,
+        "end": 45.36,
+        "text": " Then, sudo dnf install mongodb-org."
+    },
+    {
+        "start": 45.36,
+        "end": 46.96,
+        "text": " mongodb-org server."
+    },
+    {
+        "start": 46.96,
+        "end": 49.040000000000006,
+        "text": " Let's install it."
+    },
+    {
+        "start": 49.040000000000006,
+        "end": 51.040000000000006,
+        "text": " Command-Shift-V, Control-Shift-V."
+    },
+    {
+        "start": 51.040000000000006,
+        "end": 51.64,
+        "text": " Press it."
+    },
+    {
+        "start": 51.64,
+        "end": 52.84,
+        "text": " Press Yes."
+    },
+    {
+        "start": 52.84,
+        "end": 56.24,
+        "text": " It may take time depending on your internet speed."
+    },
+    {
+        "start": 56.24,
+        "end": 57.480000000000004,
+        "text": " It's installed."
+    },
+    {
+        "start": 57.48,
+        "end": 61.919999999999995,
+        "text": " Next step is to enable the MongoDB service."
+    },
+    {
+        "start": 61.919999999999995,
+        "end": 63.08,
+        "text": " Let's do it."
+    },
+    {
+        "start": 63.08,
+        "end": 64.08,
+        "text": " It's enabled."
+    },
+    {
+        "start": 64.08,
+        "end": 66.2,
+        "text": " Now, we will start it."
+    },
+    {
+        "start": 66.2,
+        "end": 66.88,
+        "text": " Start."
+    },
+    {
+        "start": 66.88,
+        "end": 67.96,
+        "text": " It's started."
+    },
+    {
+        "start": 67.96,
+        "end": 69.72,
+        "text": " It's enabled."
+    },
+    {
+        "start": 69.72,
+        "end": 70.67999999999999,
+        "text": " Let's check the status."
+    },
+    {
+        "start": 70.67999999999999,
+        "end": 71.32,
+        "text": " No need."
+    },
+    {
+        "start": 71.32,
+        "end": 72.16,
+        "text": " Let's check the status."
+    },
+    {
+        "start": 72.16,
+        "end": 73.6,
+        "text": " It's active."
+    },
+    {
+        "start": 73.6,
+        "end": 74.44,
+        "text": " Very good."
+    },
+    {
+        "start": 74.44,
+        "end": 75.24,
+        "text": " It's active."
+    },
+    {
+        "start": 75.24,
+        "end": 76.92,
+        "text": " Let's check the version."
+    },
+    {
+        "start": 76.92,
+        "end": 78.36,
+        "text": " mongod version."
+    },
+    {
+        "start": 78.36,
+        "end": 80.6,
+        "text": " It's 4.4.4."
+    },
+    {
+        "start": 80.6,
+        "end": 81.36,
+        "text": " Very good."
+    },
+    {
+        "start": 81.36,
+        "end": 82.75999999999999,
+        "text": " Control-L."
+    },
+    {
+        "start": 82.75999999999999,
+        "end": 85.44,
+        "text": " Now, we have to start the shell."
+    },
+    {
+        "start": 85.44,
+        "end": 87.44,
+        "text": " Let's type mongo."
+    },
+    {
+        "start": 87.44,
+        "end": 89.75999999999999,
+        "text": " It will start the shell."
+    },
+    {
+        "start": 89.75999999999999,
+        "end": 90.56,
+        "text": " mongoshell."
+    },
+    {
+        "start": 90.56,
+        "end": 92.56,
+        "text": " It's started."
+    },
+    {
+        "start": 92.56,
+        "end": 93.32,
+        "text": " Very good."
+    },
+    {
+        "start": 93.32,
+        "end": 95.08,
+        "text": " Let's check the control."
+    },
+    {
+        "start": 95.08,
+        "end": 96.08,
+        "text": " Show db."
+    },
+    {
+        "start": 96.08,
+        "end": 98.0,
+        "text": " It's showing admin, college."
+    },
+    {
+        "start": 98.0,
+        "end": 100.28,
+        "text": " I might have created a college."
+    },
+    {
+        "start": 100.28,
+        "end": 102.0,
+        "text": " It's showing config and local."
+    },
+    {
+        "start": 102.0,
+        "end": 102.72,
+        "text": " Very good."
+    },
+    {
+        "start": 102.72,
+        "end": 105.32,
+        "text": " Use college."
+    },
+    {
+        "start": 105.32,
+        "end": 107.0,
+        "text": " Show collections."
+    },
+    {
+        "start": 107.0,
+        "end": 108.16,
+        "text": " It's showing teachers."
+    },
+    {
+        "start": 108.16,
+        "end": 111.47999999999999,
+        "text": " Let's find db.teachers."
+    },
+    {
+        "start": 111.47999999999999,
+        "end": 112.2,
+        "text": " It's showing."
+    },
+    {
+        "start": 112.2,
+        "end": 112.92,
+        "text": " No problem."
+    },
+    {
+        "start": 113.32000000000001,
+        "end": 116.24000000000001,
+        "text": " So, MongoDB is installed on Linux."
+    },
+    {
+        "start": 116.24000000000001,
+        "end": 117.12,
+        "text": " Very good."
+    },
+    {
+        "start": 117.12,
+        "end": 120.28,
+        "text": " You will get the link of the next video on this card."
+    }
+]

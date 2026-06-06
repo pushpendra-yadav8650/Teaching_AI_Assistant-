@@ -1,0 +1,656 @@
+{
+    "chunks": [
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 0.0,
+            "end": 4.32,
+            "text": " In this video, we have to create a DB in the MongoDB server."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 7.12,
+            "end": 11.200000000000001,
+            "text": " In the last video, we installed the MongoDB server and the MongoShell."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 11.200000000000001,
+            "end": 13.280000000000001,
+            "text": " We will open the MongoShell."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 13.280000000000001,
+            "end": 14.4,
+            "text": " Press enter."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 14.4,
+            "end": 16.56,
+            "text": " It is connected to 2707."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 16.56,
+            "end": 17.28,
+            "text": " Very good."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 17.28,
+            "end": 20.88,
+            "text": " Our MongoDB server is running on 2707 port."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 20.88,
+            "end": 21.92,
+            "text": " It is connected."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 21.92,
+            "end": 22.400000000000002,
+            "text": " Okay."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 22.400000000000002,
+            "end": 24.72,
+            "text": " The picture is cleared from Ctrl-L."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 24.72,
+            "end": 25.28,
+            "text": " Let's see."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 25.28,
+            "end": 26.32,
+            "text": " Let's do show DBs."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 26.32,
+            "end": 27.84,
+            "text": " Which DBs are there?"
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 27.919999999999998,
+            "end": 30.32,
+            "text": " Admin, config, local, new DB, test."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 30.32,
+            "end": 30.96,
+            "text": " These are all."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 30.96,
+            "end": 31.28,
+            "text": " Okay."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 31.28,
+            "end": 31.92,
+            "text": " No problem."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 31.92,
+            "end": 33.92,
+            "text": " We have to create a new DB."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 33.92,
+            "end": 34.8,
+            "text": " How?"
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 34.8,
+            "end": 36.88,
+            "text": " Use latest DB."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 36.88,
+            "end": 38.0,
+            "text": " Use latest DB."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 38.0,
+            "end": 41.76,
+            "text": " I want to create a database named latest DB."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 41.76,
+            "end": 43.36,
+            "text": " So, I will write use latest DB."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 43.36,
+            "end": 43.84,
+            "text": " Okay."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 43.84,
+            "end": 45.28,
+            "text": " Latest DB does not exist."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 45.28,
+            "end": 48.0,
+            "text": " So, MongoDB knows that it does not exist."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 48.0,
+            "end": 50.480000000000004,
+            "text": " So, it will create it for us."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 50.480000000000004,
+            "end": 51.519999999999996,
+            "text": " Switched to DB."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 51.519999999999996,
+            "end": 52.96,
+            "text": " Latest DB is here."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 52.96,
+            "end": 56.24,
+            "text": " It means that the latest DB has been created for you."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 56.24,
+            "end": 56.96,
+            "text": " What do I have to do?"
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 57.04,
+            "end": 60.72,
+            "text": " Suppose I want to create a collection in the latest DB."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 60.72,
+            "end": 64.16,
+            "text": " So, I will write DB.collection."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 64.16,
+            "end": 66.48,
+            "text": " Suppose I am writing students."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 66.48,
+            "end": 69.68,
+            "text": " Now, I am already in the latest DB."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 69.68,
+            "end": 71.6,
+            "text": " So, I will not write its name again and again."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 71.6,
+            "end": 73.04,
+            "text": " I will write DB only."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 73.04,
+            "end": 75.6,
+            "text": " It will understand that you are talking about the latest DB."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 75.6,
+            "end": 77.04,
+            "text": " DB.students."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 77.04,
+            "end": 78.4,
+            "text": " It does not exist."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 78.4,
+            "end": 79.68,
+            "text": " So, it will create it by itself."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 79.68,
+            "end": 83.04,
+            "text": " It means that there will be many collections in the DB."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 83.04,
+            "end": 85.6,
+            "text": " I want to go inside students."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 85.67999999999999,
+            "end": 86.47999999999999,
+            "text": " But it does not exist."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 86.47999999999999,
+            "end": 87.52,
+            "text": " So, it will create it."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 87.52,
+            "end": 90.08,
+            "text": " DB.students.insert1."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 90.08,
+            "end": 90.72,
+            "text": " What will happen by this?"
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 90.72,
+            "end": 93.03999999999999,
+            "text": " I want a collection named students to be created."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 93.03999999999999,
+            "end": 95.11999999999999,
+            "text": " I want a document to be added inside it."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 95.11999999999999,
+            "end": 97.03999999999999,
+            "text": " I want to insert a student."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 97.03999999999999,
+            "end": 98.39999999999999,
+            "text": " I will give some JSON inside it."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 98.39999999999999,
+            "end": 98.96,
+            "text": " Name."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 98.96,
+            "end": 99.28,
+            "text": " What is its name?"
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 99.28,
+            "end": 100.24,
+            "text": " Its name is Ram."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 100.24,
+            "end": 100.72,
+            "text": " Comma."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 100.72,
+            "end": 101.52,
+            "text": " What is its age?"
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 101.52,
+            "end": 102.47999999999999,
+            "text": " Its age is 12 years."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 102.47999999999999,
+            "end": 102.88,
+            "text": " Okay."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 102.88,
+            "end": 103.84,
+            "text": " Acknowledged true."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 103.84,
+            "end": 105.28,
+            "text": " It means that it has been created."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 105.28,
+            "end": 106.39999999999999,
+            "text": " Let's create one more."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 106.39999999999999,
+            "end": 107.67999999999999,
+            "text": " Let's name it Shyam."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 107.67999999999999,
+            "end": 109.36,
+            "text": " And let's keep the age 13 years."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 109.36,
+            "end": 110.39999999999999,
+            "text": " Acknowledgement has come."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 110.39999999999999,
+            "end": 111.28,
+            "text": " It has also been created."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 111.28,
+            "end": 111.52,
+            "text": " Okay."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 111.52,
+            "end": 112.32,
+            "text": " No problem."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 112.32,
+            "end": 114.24,
+            "text": " I have to see whether it has been created or not."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 114.24,
+            "end": 114.88,
+            "text": " So, what will I write?"
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 115.36,
+            "end": 117.67999999999999,
+            "text": " Which is pointing to the current DB."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 117.67999999999999,
+            "end": 118.8,
+            "text": " DB."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 118.8,
+            "end": 119.67999999999999,
+            "text": " Name of the collection."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 119.67999999999999,
+            "end": 120.56,
+            "text": " What was the name of the collection?"
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 120.56,
+            "end": 121.28,
+            "text": " Students."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 121.28,
+            "end": 122.24,
+            "text": " .find"
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 122.24,
+            "end": 123.19999999999999,
+            "text": " What will happen by find?"
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 123.19999999999999,
+            "end": 124.47999999999999,
+            "text": " All of them will come."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 124.47999999999999,
+            "end": 127.44,
+            "text": " All of your documents will be added in the students collection."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 127.44,
+            "end": 127.92,
+            "text": " I have entered."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 128.72,
+            "end": 129.44,
+            "text": " It has come."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 129.44,
+            "end": 130.72,
+            "text": " Two students have come."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 130.72,
+            "end": 131.51999999999998,
+            "text": " The first is Ram."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 131.51999999999998,
+            "end": 132.48,
+            "text": " The second is Shyam."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 132.48,
+            "end": 133.28,
+            "text": " There is one more field."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 133.28,
+            "end": 133.68,
+            "text": " ID."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 133.68,
+            "end": 134.48,
+            "text": " What is this ID?"
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 134.48,
+            "end": 138.32,
+            "text": " It is a unique identifier for each document."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 138.32,
+            "end": 139.44,
+            "text": " This is a document."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 139.44,
+            "end": 140.4,
+            "text": " This is a document."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 140.4,
+            "end": 140.96,
+            "text": " So, what is it?"
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 140.96,
+            "end": 142.64,
+            "text": " It is a unique identifier."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 142.64,
+            "end": 144.16,
+            "text": " Okay, that's all in this video."
+        },
+        {
+            "number": "1",
+            "title": "How to create database in MongoDB in Hindi",
+            "start": 144.16,
+            "end": 147.04,
+            "text": " For the next video, you have to click on this card."
+        }
+    ],
+    "text": " In this video, we have to create a DB in the MongoDB server. In the last video, we installed the MongoDB server and the MongoShell. We will open the MongoShell. Press enter. It is connected to 2707. Very good. Our MongoDB server is running on 2707 port. It is connected. Okay. The picture is cleared from Ctrl-L. Let's see. Let's do show DBs. Which DBs are there? Admin, config, local, new DB, test. These are all. Okay. No problem. We have to create a new DB. How? Use latest DB. Use latest DB. I want to create a database named latest DB. So, I will write use latest DB. Okay. Latest DB does not exist. So, MongoDB knows that it does not exist. So, it will create it for us. Switched to DB. Latest DB is here. It means that the latest DB has been created for you. What do I have to do? Suppose I want to create a collection in the latest DB. So, I will write DB.collection. Suppose I am writing students. Now, I am already in the latest DB. So, I will not write its name again and again. I will write DB only. It will understand that you are talking about the latest DB. DB.students. It does not exist. So, it will create it by itself. It means that there will be many collections in the DB. I want to go inside students. But it does not exist. So, it will create it. DB.students.insert1. What will happen by this? I want a collection named students to be created. I want a document to be added inside it. I want to insert a student. I will give some JSON inside it. Name. What is its name? Its name is Ram. Comma. What is its age? Its age is 12 years. Okay. Acknowledged true. It means that it has been created. Let's create one more. Let's name it Shyam. And let's keep the age 13 years. Acknowledgement has come. It has also been created. Okay. No problem. I have to see whether it has been created or not. So, what will I write? Which is pointing to the current DB. DB. Name of the collection. What was the name of the collection? Students. .find What will happen by find? All of them will come. All of your documents will be added in the students collection. I have entered. It has come. Two students have come. The first is Ram. The second is Shyam. There is one more field. ID. What is this ID? It is a unique identifier for each document. This is a document. This is a document. So, what is it? It is a unique identifier. Okay, that's all in this video. For the next video, you have to click on this card."
+}

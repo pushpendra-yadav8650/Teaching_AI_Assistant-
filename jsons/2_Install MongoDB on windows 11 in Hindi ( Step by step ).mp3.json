@@ -1,0 +1,1027 @@
+{
+    "chunks": [
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 0.0,
+            "end": 3.04,
+            "text": " In this video we will install MongoDB on Windows"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 3.04,
+            "end": 5.68,
+            "text": " Download MongoDB"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 5.68,
+            "end": 7.5200000000000005,
+            "text": " Download MongoDB"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 7.5200000000000005,
+            "end": 8.72,
+            "text": " Click on first link"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 8.72,
+            "end": 10.24,
+            "text": " We are going to download community server"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 10.24,
+            "end": 12.48,
+            "text": " Version is written, Windows is written"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 12.48,
+            "end": 13.84,
+            "text": " Package is MSI and ZIP"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 13.84,
+            "end": 14.96,
+            "text": " We will download MSI"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 14.96,
+            "end": 16.4,
+            "text": " It will be around 400 MB"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 16.4,
+            "end": 17.92,
+            "text": " Download is done, click on it"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 17.92,
+            "end": 20.240000000000002,
+            "text": " Installer is open, click on next"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 20.240000000000002,
+            "end": 22.0,
+            "text": " Accept and click on next"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 22.0,
+            "end": 24.080000000000002,
+            "text": " We want complete installation"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 24.080000000000002,
+            "end": 26.240000000000002,
+            "text": " Click on complete, no problem"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 26.240000000000002,
+            "end": 29.04,
+            "text": " Here is the option to install MongoDB as service"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 29.04,
+            "end": 32.879999999999995,
+            "text": " This will make MongoDB server start in background"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 32.879999999999995,
+            "end": 34.8,
+            "text": " We don't need to do anything"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 34.8,
+            "end": 36.72,
+            "text": " Here is the name of the service, MongoDB"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 36.72,
+            "end": 38.16,
+            "text": " You can write anything, no problem"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 38.16,
+            "end": 40.56,
+            "text": " Data directory is where data will be stored"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 40.56,
+            "end": 42.0,
+            "text": " And logs will be hidden there"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 42.0,
+            "end": 42.879999999999995,
+            "text": " That is log directory"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 42.879999999999995,
+            "end": 44.48,
+            "text": " Next, let's install"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 48.4,
+            "end": 51.120000000000005,
+            "text": " Here it is written, Installing MongoDB Compass"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 51.120000000000005,
+            "end": 54.0,
+            "text": " This is a GUI, graphical user interface"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 54.0,
+            "end": 55.92,
+            "text": " To interact with MongoDB"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 55.92,
+            "end": 57.2,
+            "text": " We can interact in two ways"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 57.28,
+            "end": 59.2,
+            "text": " Either we can interact with command line"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 59.2,
+            "end": 60.080000000000005,
+            "text": " Which is shell"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 60.080000000000005,
+            "end": 62.32,
+            "text": " Or we can use GUI"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 62.32,
+            "end": 63.84,
+            "text": " Installation is done, let's finish"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 63.84,
+            "end": 66.16,
+            "text": " As soon as you click on finish"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 66.16,
+            "end": 69.44,
+            "text": " MongoDB Compass will start in front of your eyes"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 69.44,
+            "end": 70.24000000000001,
+            "text": " Let's do next"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 70.24000000000001,
+            "end": 71.68,
+            "text": " Next is telling what is this"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 71.68,
+            "end": 72.16,
+            "text": " Okay"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 72.16,
+            "end": 74.0,
+            "text": " Very good, very good"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 74.0,
+            "end": 74.88,
+            "text": " Get started"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 74.88,
+            "end": 76.4,
+            "text": " Okay, let's save it"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 76.4,
+            "end": 77.04,
+            "text": " What is this?"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 77.04,
+            "end": 77.84,
+            "text": " It's GUI"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 77.84,
+            "end": 79.04,
+            "text": " We will read it later, we will do it easily"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 79.04,
+            "end": 80.08,
+            "text": " No problem"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 80.08,
+            "end": 81.76,
+            "text": " For now, let's go to Windows"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 81.76,
+            "end": 83.44,
+            "text": " And search services"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 83.44,
+            "end": 84.56,
+            "text": " So, services are here"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 84.56,
+            "end": 86.08,
+            "text": " If I write M here"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 86.16,
+            "end": 88.16,
+            "text": " And let's go to Mongo"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 88.16,
+            "end": 89.84,
+            "text": " Here it will be written with the name of Mongo"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 89.84,
+            "end": 91.44,
+            "text": " It is written here, MongoDB server"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 91.44,
+            "end": 93.36,
+            "text": " So, it will start like a service"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 93.36,
+            "end": 95.03999999999999,
+            "text": " As soon as you start your system"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 95.03999999999999,
+            "end": 96.48,
+            "text": " You can start from here"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 96.48,
+            "end": 97.36,
+            "text": " You can stop from here"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 97.36,
+            "end": 99.6,
+            "text": " Obviously, if you want to interact"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 99.6,
+            "end": 100.88,
+            "text": " If you want to create a database"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 100.88,
+            "end": 101.92,
+            "text": " If you want to run a query"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 101.92,
+            "end": 102.96,
+            "text": " So, it should start"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 102.96,
+            "end": 103.92,
+            "text": " If you want to close it"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 103.92,
+            "end": 105.03999999999999,
+            "text": " Then close it from here"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 105.03999999999999,
+            "end": 106.56,
+            "text": " Or go to CMD"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 106.56,
+            "end": 109.6,
+            "text": " And write there, Net Stop MongoDB"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 109.6,
+            "end": 110.4,
+            "text": " What is MongoDB?"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 110.4,
+            "end": 111.28,
+            "text": " It is the name of the service"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 111.28,
+            "end": 113.12,
+            "text": " Access is denied"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 113.12,
+            "end": 113.44,
+            "text": " Why?"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 113.44,
+            "end": 115.68,
+            "text": " Because I have not opened it from the administrator"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 115.84,
+            "end": 117.12,
+            "text": " So, go to CMD"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 117.12,
+            "end": 119.52000000000001,
+            "text": " And run as administrator"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 119.52000000000001,
+            "end": 121.52000000000001,
+            "text": " Here it is written Net Start"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 121.52000000000001,
+            "end": 123.12,
+            "text": " Or Net Stop"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 123.12,
+            "end": 124.16000000000001,
+            "text": " If you want to close it"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 124.16000000000001,
+            "end": 124.88000000000001,
+            "text": " Then Net Stop"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 124.88000000000001,
+            "end": 125.92,
+            "text": " Then the name of the service"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 125.92,
+            "end": 127.52000000000001,
+            "text": " Which is MongoDB"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 127.52000000000001,
+            "end": 128.96,
+            "text": " It stopped, very good"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 128.96,
+            "end": 130.0,
+            "text": " If you want to start"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 130.0,
+            "end": 132.16,
+            "text": " Then Net Start MongoDB"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 132.16,
+            "end": 133.92000000000002,
+            "text": " We wrote MongoDB there"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 133.92000000000002,
+            "end": 134.88,
+            "text": " When we were installing"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 134.88,
+            "end": 135.52,
+            "text": " The name of the service"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 135.52,
+            "end": 136.4,
+            "text": " So, it started"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 136.4,
+            "end": 137.28,
+            "text": " So, this is fine"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 137.28,
+            "end": 137.92000000000002,
+            "text": " No problem"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 137.92000000000002,
+            "end": 139.36,
+            "text": " But I have to run queries"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 139.36,
+            "end": 140.08,
+            "text": " Where should I run queries?"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 140.08,
+            "end": 141.52,
+            "text": " To run queries"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 141.52,
+            "end": 143.04000000000002,
+            "text": " You have to download MongoShell"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 143.04000000000002,
+            "end": 143.92000000000002,
+            "text": " We went to Google"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 144.0,
+            "end": 144.72,
+            "text": " It is written on Google"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 144.72,
+            "end": 145.92,
+            "text": " MongoShell download"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 145.92,
+            "end": 146.48,
+            "text": " It came"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 146.48,
+            "end": 147.44,
+            "text": " The first link came"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 147.44,
+            "end": 149.67999999999998,
+            "text": " So, it is Windows 64 bit"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 149.67999999999998,
+            "end": 150.64,
+            "text": " The package is zip"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 150.64,
+            "end": 151.6,
+            "text": " I want MSI"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 151.6,
+            "end": 153.35999999999999,
+            "text": " So, here will be some option of MSI"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 153.35999999999999,
+            "end": 153.83999999999997,
+            "text": " Let's see"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 153.83999999999997,
+            "end": 154.64,
+            "text": " Here is MSI"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 154.64,
+            "end": 155.51999999999998,
+            "text": " Click on MSI"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 155.51999999999998,
+            "end": 156.39999999999998,
+            "text": " Click on MSI"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 156.39999999999998,
+            "end": 157.2,
+            "text": " Downloaded"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 157.2,
+            "end": 158.23999999999998,
+            "text": " We need installer"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 158.23999999999998,
+            "end": 159.04,
+            "text": " Okay, it is downloading"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 159.04,
+            "end": 159.92,
+            "text": " No problem"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 159.92,
+            "end": 160.39999999999998,
+            "text": " No"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 160.39999999999998,
+            "end": 161.44,
+            "text": " Click on it"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 161.44,
+            "end": 162.39999999999998,
+            "text": " So, I run the installer"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 162.39999999999998,
+            "end": 163.35999999999999,
+            "text": " Next"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 163.35999999999999,
+            "end": 164.23999999999998,
+            "text": " In this"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 164.23999999999998,
+            "end": 166.16,
+            "text": " It is asking for the path of MongoShell"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 166.16,
+            "end": 167.2,
+            "text": " Let's change it"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 167.2,
+            "end": 168.48,
+            "text": " In C drive"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 168.48,
+            "end": 169.92,
+            "text": " I made a MongoSH folder"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 169.92,
+            "end": 170.95999999999998,
+            "text": " Let's put it in it"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 170.95999999999998,
+            "end": 171.76,
+            "text": " Next"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 171.76,
+            "end": 172.56,
+            "text": " Let's install"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 172.56,
+            "end": 173.44,
+            "text": " Let's finish"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 173.52,
+            "end": 174.72,
+            "text": " The folder which I made"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 174.72,
+            "end": 175.68,
+            "text": " Where it is installed"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 175.68,
+            "end": 176.48,
+            "text": " Go to it"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 176.48,
+            "end": 178.88,
+            "text": " Click on mongossh.exe"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 178.88,
+            "end": 180.96,
+            "text": " Give the connection string"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 180.96,
+            "end": 183.68,
+            "text": " MongoDB localhost 2707"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 183.68,
+            "end": 184.16,
+            "text": " Okay"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 184.16,
+            "end": 186.4,
+            "text": " Here our service is started"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 186.4,
+            "end": 188.0,
+            "text": " You have to give the port number"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 188.0,
+            "end": 188.4,
+            "text": " Okay"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 188.4,
+            "end": 190.88,
+            "text": " So, now CLI is running"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 190.88,
+            "end": 192.24,
+            "text": " You can write anything here"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 192.24,
+            "end": 192.96,
+            "text": " You can write command"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 192.96,
+            "end": 194.4,
+            "text": " Like I write show dbs"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 194.4,
+            "end": 195.52,
+            "text": " Show dbs"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 196.16,
+            "end": 198.72,
+            "text": " So, all the dbs will come to me"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 198.72,
+            "end": 199.12,
+            "text": " Okay"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 199.12,
+            "end": 200.56,
+            "text": " So, this is the current db"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 200.56,
+            "end": 202.0,
+            "text": " Which is auto configured"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 202.0,
+            "end": 202.4,
+            "text": " Okay"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 202.4,
+            "end": 204.08,
+            "text": " If we do control c, then shell will be closed"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 204.08,
+            "end": 205.6,
+            "text": " So, this is the story of this video"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 205.6,
+            "end": 207.68,
+            "text": " In this video, we installed"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 207.68,
+            "end": 208.48000000000002,
+            "text": " MongoDB"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 208.48000000000002,
+            "end": 210.24,
+            "text": " Installed MongoShell"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 210.24,
+            "end": 212.4,
+            "text": " Installed MongoCompass"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 212.4,
+            "end": 213.36,
+            "text": " That's all in this video"
+        },
+        {
+            "number": "2",
+            "title": "Install MongoDB on windows 11 in Hindi ( Step by step )",
+            "start": 213.36,
+            "end": 215.68,
+            "text": " You will get the link of the next video here"
+        }
+    ],
+    "text": " In this video we will install MongoDB on Windows Download MongoDB Download MongoDB Click on first link We are going to download community server Version is written, Windows is written Package is MSI and ZIP We will download MSI It will be around 400 MB Download is done, click on it Installer is open, click on next Accept and click on next We want complete installation Click on complete, no problem Here is the option to install MongoDB as service This will make MongoDB server start in background We don't need to do anything Here is the name of the service, MongoDB You can write anything, no problem Data directory is where data will be stored And logs will be hidden there That is log directory Next, let's install Here it is written, Installing MongoDB Compass This is a GUI, graphical user interface To interact with MongoDB We can interact in two ways Either we can interact with command line Which is shell Or we can use GUI Installation is done, let's finish As soon as you click on finish MongoDB Compass will start in front of your eyes Let's do next Next is telling what is this Okay Very good, very good Get started Okay, let's save it What is this? It's GUI We will read it later, we will do it easily No problem For now, let's go to Windows And search services So, services are here If I write M here And let's go to Mongo Here it will be written with the name of Mongo It is written here, MongoDB server So, it will start like a service As soon as you start your system You can start from here You can stop from here Obviously, if you want to interact If you want to create a database If you want to run a query So, it should start If you want to close it Then close it from here Or go to CMD And write there, Net Stop MongoDB What is MongoDB? It is the name of the service Access is denied Why? Because I have not opened it from the administrator So, go to CMD And run as administrator Here it is written Net Start Or Net Stop If you want to close it Then Net Stop Then the name of the service Which is MongoDB It stopped, very good If you want to start Then Net Start MongoDB We wrote MongoDB there When we were installing The name of the service So, it started So, this is fine No problem But I have to run queries Where should I run queries? To run queries You have to download MongoShell We went to Google It is written on Google MongoShell download It came The first link came So, it is Windows 64 bit The package is zip I want MSI So, here will be some option of MSI Let's see Here is MSI Click on MSI Click on MSI Downloaded We need installer Okay, it is downloading No problem No Click on it So, I run the installer Next In this It is asking for the path of MongoShell Let's change it In C drive I made a MongoSH folder Let's put it in it Next Let's install Let's finish The folder which I made Where it is installed Go to it Click on mongossh.exe Give the connection string MongoDB localhost 2707 Okay Here our service is started You have to give the port number Okay So, now CLI is running You can write anything here You can write command Like I write show dbs Show dbs So, all the dbs will come to me Okay So, this is the current db Which is auto configured Okay If we do control c, then shell will be closed So, this is the story of this video In this video, we installed MongoDB Installed MongoShell Installed MongoCompass That's all in this video You will get the link of the next video here"
+}

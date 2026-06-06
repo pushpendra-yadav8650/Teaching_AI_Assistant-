@@ -1,0 +1,7 @@
+ I am teaching mongodb using mongodbdatabasae course .Here are video subtitle chunks containing video title, video number , start tiem in seconds. end time in secondss, the text at that time:
+
+[{"title":"Install MongoDB on windows 11 in Hindi ( Step by step )","number":"2","start":109.6,"end":110.4,"text":" What is MongoDB?"},{"title":"Install MongoDB on windows 11 in Hindi ( Step by step )","number":"2","start":125.92,"end":127.52,"text":" Which is MongoDB"},{"title":"Install MongoDB on windows 11 in Hindi ( Step by step )","number":"2","start":207.68,"end":208.48,"text":" MongoDB"},{"title":"vidssave","number":"4","start":6.92,"end":9.52,"text":" The question is, what is a MongoDB?"},{"title":"Install MongoDB on windows 11 in Hindi ( Step by step )","number":"2","start":3.04,"end":5.68,"text":" Download MongoDB"}]
+_____________________________________________________
+"what is mongodb "
+user asked this question realted to the video chunks, yout have to answer where ans how much content tought in whic video (in which video and at waht timestamp) and guide the user to go to that particular video. If user asks unrealted question, tell him that you can only answer questions realted to the course
+
